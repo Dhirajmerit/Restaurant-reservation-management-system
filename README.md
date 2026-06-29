@@ -347,13 +347,12 @@ Restaurant-reservation-management-system
 
 > Replace these placeholders with your application screenshots.
 
-| Home Page      | Reservation Form |
-| -------------- | ---------------- |
-| *(Screenshot)* | *(Screenshot)*   |
+<img width="1917" height="972" alt="Screenshot 2026-06-29 154907" src="https://github.com/user-attachments/assets/c81457d2-4f9d-403d-98fc-52d59e79a011" />
 
-| Admin Dashboard | Swagger UI     |
-| --------------- | -------------- |
-| *(Screenshot)*  | *(Screenshot)* |
+<img width="1917" height="968" alt="image" src="https://github.com/user-attachments/assets/6647eabd-03db-47e6-a2ff-90ab6291dc02" />
+
+<img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/7a746ef6-c54a-48bc-86d5-1f4511dc1e42" />
+
 
 ---
 
