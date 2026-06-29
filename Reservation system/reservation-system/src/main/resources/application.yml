@@ -1,0 +1,32 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/restaurant_db
+    username: postgres         # change to your PostgreSQL username
+    password: ${DB_PASSWORD}    # set DB_PASSWORD environment variable
+    driver-class-name: org.postgresql.Driver
+
+    # HikariCP connection pool (keeps DB connections ready, improves reliability)
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 30000
+      idle-timeout: 600000
+
+  jpa:
+    hibernate:
+      ddl-auto: update         # auto-creates/updates tables from your entities
+    show-sql: true             # logs SQL queries (helpful during dev)
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+# Swagger UI available at http://localhost:8080/swagger-ui.html
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+server:
+  port: 8080
