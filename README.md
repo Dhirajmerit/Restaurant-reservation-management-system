@@ -345,7 +345,6 @@ Restaurant-reservation-management-system
 
 # 📸 Screenshots
 
-> Replace these placeholders with your application screenshots.
 
 <img width="1917" height="972" alt="Screenshot 2026-06-29 154907" src="https://github.com/user-attachments/assets/c81457d2-4f9d-403d-98fc-52d59e79a011" />
 
