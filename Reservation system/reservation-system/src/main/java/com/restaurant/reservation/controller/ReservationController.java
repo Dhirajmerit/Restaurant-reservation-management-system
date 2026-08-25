@@ -19,6 +19,7 @@ import java.util.List;
 @RequiredArgsConstructor
 @Tag(name = "Reservations", description = "Create, view, update and cancel reservations")
 @CrossOrigin(origins = "*") // Allow any frontend to call this API (restrict in production)
+
 public class ReservationController {
 
     private final ReservationService reservationService;
