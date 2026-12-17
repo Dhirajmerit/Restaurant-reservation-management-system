@@ -1,8 +1,10 @@
 spring:
+  config:
+    import: optional:file:.env[.properties],optional:file:../../.env[.properties]
   datasource:
     url: jdbc:postgresql://localhost:5432/restaurant_db
-    username: postgres         # change to your PostgreSQL username
-    password: ${DB_PASSWORD}    # set DB_PASSWORD environment variable
+    username: ${DB_USERNAME:postgres}    # set DB_USERNAME or defaults to postgres
+    password: ${DB_PASSWORD}             # set DB_PASSWORD in environment or .env file
     driver-class-name: org.postgresql.Driver
 
     # HikariCP connection pool (keeps DB connections ready, improves reliability)

@@ -1,0 +1,19 @@
+# Environment variables & local secrets
+.env
+.env.local
+.env.*.local
+application-local.yml
+application-local.properties
+
+# Maven / Java build artifacts
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
