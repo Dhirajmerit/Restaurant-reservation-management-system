@@ -280,7 +280,7 @@ Once running:
 * **Web Application**: `http://localhost:8080`
 * **Swagger UI (Admin & API testing)**: `http://localhost:8080/swagger-ui.html`
 
-> **Tip:** Make sure to create at least one table via `POST /api/tables` (using Swagger UI or `curl`) before testing availability in the booking widget, otherwise `/api/tables/available` will return an empty list.
+> **Demo Data:** With `app.demo.seed: true` in `application.yml` (enabled by default), starting the app against an empty database automatically seeds **7 sample tables** (`Table 1`–`Table 6` active across `indoor`/`terrace`/`private`, plus inactive `Table 7`) and **6 upcoming sample reservations** (`CONFIRMED`, `PENDING`, and `CANCELLED`) starting tomorrow. Set `app.demo.seed: false` to disable automatic seeding.
 
 ---
 
@@ -304,7 +304,8 @@ Restaurant_Reservation_system/
             │   ├── java/com/restaurant/reservation/
             │   │   ├── ReservationApplication.java
             │   │   ├── config/
-            │   │   │   └── CorsConfig.java
+            │   │   │   ├── CorsConfig.java
+            │   │   │   └── DemoDataSeeder.java
             │   │   ├── controller/
             │   │   │   ├── ReservationController.java
             │   │   │   └── TableController.java

@@ -32,3 +32,8 @@ springdoc:
 
 server:
   port: 8080
+
+# Seed demo tables and upcoming reservations automatically when DB is empty (set false in production)
+app:
+  demo:
+    seed: true
